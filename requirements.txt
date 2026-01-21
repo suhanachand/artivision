@@ -1,0 +1,10 @@
+opencv-python
+ultralytics
+dlib
+face_recognition
+pytesseract
+numpy
+torch
+torchvision
+pyttsx3
+openai
